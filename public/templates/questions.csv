@@ -1,0 +1,4 @@
+type,question,option_a,option_b,option_c,option_d,answer,points
+MCQ,How many surahs are in the Quran?,110,114,120,99,B,1
+TRUE_FALSE,Surah Al-Fatihah has 7 verses.,,,,,true,1
+SHORT,Name the longest surah of the Quran.,,,,,Al-Baqarah,2
